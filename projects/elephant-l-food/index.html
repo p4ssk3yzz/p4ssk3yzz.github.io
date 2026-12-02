@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ELEPHANT L. FOOD ENTERPRISE CO. LTD - Premium Snacks & Food Manufacturing in Vikindu, Mkuranga, Pwani, Tanzania.">
+    <title>ELEPHANT L. FOOD ENTERPRISE CO. LTD | Crispy Snacks Tanzania</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand">
+                <img src="favicon.png" alt="Elephant L. Logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">ELEPHANT L.</span>
+                    <span class="brand-sub">FOOD ENTERPRISE CO. LTD</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#distribution" class="nav-link">Wholesale</a>
+                <a href="#contact" class="nav-link btn-nav">Contact Us</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Animated Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-media">
+            <img src="hero-bg.jpg" alt="Coolnice Crispy Snacks Showcase" class="hero-bg-motion">
+            <canvas id="spiceCanvas"></canvas>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-badge reveal">TANZANIA FOOD MANUFACTURING EXCELLENCE</div>
+            <h1 class="hero-title reveal">
+                BOLD CRUNCH.<br>
+                <span class="text-gradient">UNFORGETTABLE SPICE.</span>
+            </h1>
+            <p class="hero-description reveal">
+                Crafted in Vikindu, Pwani by <strong>ELEPHANT L. FOOD ENTERPRISE CO. LTD</strong>. Delivering high-energy flavor, crisp texture, and trusted quality across Tanzania and East Africa.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#products" class="btn btn-primary">Explore Our Products</a>
+                <a href="#contact" class="btn btn-outline">Become a Distributor</a>
+            </div>
+
+            <div class="hero-metrics reveal">
+                <div class="metric-item">
+                    <span class="metric-value">28g</span>
+                    <span class="metric-label">Sealed Freshness Packs</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <span class="metric-value">100%</span>
+                    <span class="metric-label">Quality Assured Production</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <span class="metric-value">PWANI</span>
+                    <span class="metric-label">Vikindu Industrial Hub</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Showcase -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">FLAGSHIP LINEUP</span>
+                <h2 class="section-title">COOLNICE CRISPY SNACKS</h2>
+                <p class="section-subtitle">
+                    Engineered for maximum crunch and vibrant spicy flavor. Move your cursor over each product showcase to inspect the packaging details.
+                </p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <article class="product-card reveal" data-tilt>
+                    <div class="product-stage">
+                        <div class="stage-glow"></div>
+                        <span class="product-tag">SINGLE PACK | NET WT: 28g</span>
+                        <div class="product-img-wrapper">
+                            <img src="crispy-arrangement.jpg" alt="Coolnice Crispy Snacks Spicy Flavor Individual Pouches" class="product-img floating-slow">
+                        </div>
+                        <button class="inspect-btn" data-image="crispy-arrangement.jpg" data-title="Coolnice Crispy Snacks - Spicy Flavor (28g Single Pouch)" data-desc="Signature vibrant red and golden-orange foil pouch engineered to lock in crispness and bold chili-spice seasoning.">
+                            Inspect Pack
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span>COOLNICE SERIES</span>
+                            <span>SPICY FLAVOR</span>
+                        </div>
+                        <h3>Crispy Snacks — Single Retail Pouch</h3>
+                        <p>
+                            Our signature 28g ready-to-eat spicy snack pouch. Designed for convenience stores, kiosks, schools, and on-the-go snacking with high visual shelf appeal.
+                        </p>
+                        <ul class="spec-list">
+                            <li><span>Net Weight:</span> <strong>28g per pouch</strong></li>
+                            <li><span>Flavor Profile:</span> <strong>Rich Savory &amp; Spicy Kick</strong></li>
+                            <li><span>Packaging:</span> <strong>Moisture-Lock Foil Seal</strong></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Product Card 2 -->
+                <article class="product-card reveal" data-tilt>
+                    <div class="product-stage">
+                        <div class="stage-glow glow-gold"></div>
+                        <span class="product-tag tag-gold">RETAIL STRIP | WHOLESALE READY</span>
+                        <div class="product-img-wrapper">
+                            <img src="crispy-multipack.jpg" alt="Coolnice Crispy Snacks Multi-Pack Strip" class="product-img floating-delayed">
+                        </div>
+                        <button class="inspect-btn" data-image="crispy-multipack.jpg" data-title="Coolnice Crispy Snacks - Multi-Pack Retail Display Strip" data-desc="Connected retail display strips built for fast point-of-sale hanging, effortless stock counting, and high retail turnover.">
+                            Inspect Strip
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span>WHOLESALE &amp; RETAIL</span>
+                            <span>DISPLAY STRIP</span>
+                        </div>
+                        <h3>Crispy Snacks — Multi-Pack Strip</h3>
+                        <p>
+                            Perforated multi-pouch retail strips tailored for supermarkets, wholesale depots, and regional distributors seeking fast-moving consumer goods.
+                        </p>
+                        <ul class="spec-list">
+                            <li><span>Format:</span> <strong>Connected Perforated Strip</strong></li>
+                            <li><span>Unit Weight:</span> <strong>28g x Multi-Unit Display</strong></li>
+                            <li><span>Supply:</span> <strong>Bulk Carton &amp; Pallet Orders</strong></li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Story & Facility -->
+    <section class="about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-visual reveal">
+                <div class="visual-frame">
+                    <img src="hero-bg.jpg" alt="Elephant L. Food Enterprise Production" class="about-img">
+                    <div class="visual-badge-box">
+                        <span class="vb-title">HEADQUARTERS &amp; PLANT</span>
+                        <span class="vb-text">Vikindu Block Q, Plot No. 2, Mkuranga, Pwani</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+                <span class="section-tag">OUR ENTERPRISE</span>
+                <h2 class="section-title">CRAFTING TANZANIA'S FAVORITE CRUNCH</h2>
+                <p>
+                    <strong>ELEPHANT L. FOOD ENTERPRISE CO. LTD</strong> is a dedicated food manufacturing enterprise headquartered in the strategic industrial corridor of Vikindu, Mkuranga District, Pwani Region, Tanzania.
+                </p>
+                <p>
+                    Under our flagship <strong>Coolnice</strong> brand, we combine modern food-processing standards, rigorous hygiene controls, and vibrant packaging technology to produce snacks that stand out on every shelf.
+                </p>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <h4>Hygienic Processing</h4>
+                        <p>Strict quality control from raw ingredient selection to hermetically sealed foil packaging.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h4>Bold Taste Innovation</h4>
+                        <p>Formulated specifically to match local and regional consumer preferences for bold, spicy crunch.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h4>Reliable Supply Chain</h4>
+                        <p>Strategically positioned near Dar es Salaam and coastal highways for rapid nationwide dispatch.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h4>Retail-First Design</h4>
+                        <p>High-visibility branding and strip formats that maximize point-of-sale velocity for merchants.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wholesale & Distribution CTA Banner -->
+    <section class="distribution-section" id="distribution">
+        <div class="container">
+            <div class="cta-box reveal">
+                <div class="cta-text">
+                    <span class="section-tag">PARTNER WITH US</span>
+                    <h2>STOCK COOLNICE SNACKS IN YOUR STORE OR DEPOT</h2>
+                    <p>
+                        We supply wholesalers, supermarkets, regional distributors, and retail chains across Tanzania. Reach our sales desk directly for bulk pricing and delivery schedules.
+                    </p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="tel:+255681788888" class="btn btn-primary">Call +255 681 788 888</a>
+                    <a href="tel:+255753885858" class="btn btn-outline">Call +255 753 885 858</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2 class="section-title">CONTACT ELEPHANT L. FOOD ENTERPRISE</h2>
+                <p class="section-subtitle">
+                    Connect with our factory office in Vikindu for wholesale inquiries, distribution partnerships, or product information.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Company Official Info -->
+                <div class="contact-details reveal">
+                    <div class="info-card">
+                        <span class="info-label">COMPANY NAME</span>
+                        <h3>ELEPHANT L. FOOD ENTERPRISE CO. LTD</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="info-label">PHYSICAL &amp; POSTAL ADDRESS</span>
+                        <p>
+                            P.O. BOX 34359<br>
+                            VIKINDU, BLOCK Q, PLOT NO. 2<br>
+                            MKURANGA, PWANI, TANZANIA
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="info-label">DIRECT TELEPHONE LINES</span>
+                        <p>
+                            <a href="tel:+255681788888">+255 681 788 888</a><br>
+                            <a href="tel:+255753885858">+255 753 885 858</a>
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="info-label">OFFICIAL EMAIL</span>
+                        <p>
+                            <a href="mailto:elephantlafrica@gmail.com">elephantlafrica@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Inquiry Form -->
+                <form class="contact-form reveal" id="inquiryForm">
+                    <h3>Send a Direct Inquiry</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name / Business Name</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your name or company" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+255 ..." required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="inquiryType">Inquiry Category</label>
+                            <select id="inquiryType" name="inquiryType">
+                                <option value="Wholesale Order">Wholesale / Bulk Order</option>
+                                <option value="Regional Distribution">Regional Distribution Partnership</option>
+                                <option value="Retail Supply">Supermarket / Retail Supply</option>
+                                <option value="General Inquiry">General Company Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us your location and estimated order volume..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Send Message to Sales Team</button>
+                    <p class="form-status" id="formStatus" role="status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="favicon.png" alt="Elephant L. Logo" class="footer-logo">
+                <div>
+                    <h4>ELEPHANT L. FOOD ENTERPRISE CO. LTD</h4>
+                    <p>P.O.BOX 34359 VIKINDU BLOCK Q PLOT NO.2 MKURANGA, PWANI, TANZANIA</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="tel:+255681788888">+255 681 788 888</a>
+                <span>|</span>
+                <a href="tel:+255753885858">+255 753 885 858</a>
+                <span>|</span>
+                <a href="mailto:elephantlafrica@gmail.com">elephantlafrica@gmail.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> ELEPHANT L. FOOD ENTERPRISE CO. LTD. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Product Lightbox Modal -->
+    <div class="modal" id="productModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" id="modalClose" aria-label="Close Modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-img-box">
+                    <img src="" alt="Product Preview" id="modalImg">
+                </div>
+                <div class="modal-details">
+                    <span class="section-tag">PRODUCT SPECIFICATION</span>
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDesc"></p>
+                    <a href="#contact" class="btn btn-primary" id="modalOrderBtn">Request Wholesale Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
