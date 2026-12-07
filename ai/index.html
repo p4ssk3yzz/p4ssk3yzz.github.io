@@ -1,1 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F7F3E9" />
+  <title>p4ssk3yzz AI</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  
+  <!-- Modern Editorial & Geometric Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Floating Cubes Layer -->
+  <div class="ambient-cubes" id="ambientCubes" aria-hidden="true"></div>
+
+  <!-- Main Viewport Container -->
+  <main class="app-shell" id="appShell">
+    
+    <!-- Conversation Stream (Hidden until first message is sent) -->
+    <section class="conversation-viewport" id="conversationViewport" aria-live="polite" hidden>
+      <div class="conversation-track" id="conversationTrack"></div>
+    </section>
+
+    <!-- Centered Identity & Input Stage -->
+    <section class="center-stage" id="centerStage">
+      <header class="brand-header" id="brandHeader">
+        <h1 class="brand-wordmark" aria-label="p4ssk3yzz AI">
+          <span class="brand-name">p4ssk3yzz</span>
+          <span class="brand-badge">AI</span>
+        </h1>
+      </header>
+
+      <div class="composer-wrapper">
+        <form class="chat-composer" id="chatForm" novalidate>
+          <!-- Image Attachment Preview Strip (Visible only when an image is staged) -->
+          <div class="attachment-preview" id="attachmentPreview" hidden>
+            <div class="preview-chip">
+              <img id="previewThumbnail" src="" alt="Attached preview" />
+              <span class="preview-name" id="previewName"></span>
+              <button type="button" class="remove-attachment" id="removeAttachment" aria-label="Remove attached image">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <!-- Hidden File Input -->
+            <input type="file" id="imageInput" accept="image/*" hidden />
+
+            <!-- Image Upload Control -->
+            <button type="button" class="control-btn" id="imageBtn" title="Attach image" aria-label="Attach image">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </button>
+
+            <!-- Auto-Expanding Textarea -->
+            <textarea
+              id="messageInput"
+              rows="1"
+              placeholder="Chat with p4ssk3yzz AI"
+              aria-label="Chat with p4ssk3yzz AI"
+              autocomplete="off"
+              spellcheck="true"
+            ></textarea>
+
+            <!-- Voice Input Control -->
+            <button type="button" class="control-btn" id="voiceBtn" title="Voice input" aria-label="Voice input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="22"></line>
+              </svg>
+            </button>
+
+            <!-- Send Control -->
+            <button type="submit" class="send-btn" id="sendBtn" title="Send message" aria-label="Send message" disabled>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="19" x2="12" y2="5"></line>
+                <polyline points="5 12 12 5 19 12"></polyline>
+              </svg>
+            </button>
+          </div>
+        </form>
+        <p class="status-toast" id="statusToast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
